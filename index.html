@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Đăng ký họp phụ huynh HK1</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fdf1c9;color:#22334f;font:16px/1.6 'Be Vietnam Pro',Arial,sans-serif}
+.note{background:#304566;color:#fff;text-align:center;padding:8px 16px;font-size:14px}
+main{max-width:770px;margin:auto;padding:20px 16px 48px}img{display:block;width:100%;border-radius:12px}
+section,fieldset{background:#fff;border:0;border-radius:12px;margin:14px 0 0;padding:24px}
+h1,legend,label.q,h2{font-family:'Baloo 2',Arial,sans-serif;line-height:1.25}h1{font-size:30px;margin:0 0 12px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0}dt{font-weight:600}dd{margin:0}
+label.q,legend{font-size:20px;font-weight:700;display:block;padding:0}legend{float:left;width:100%}legend+*{clear:both}
+.r{color:#b3261e}small{display:block;font-size:14px;color:#52617a}
+input[type=text],input[type=tel]{width:100%;font:inherit;padding:11px 12px;margin-top:10px;border:1.5px solid #8b98ad;border-radius:8px;color:inherit;background:#fff}
+.g{display:grid;gap:10px;padding-top:12px;grid-template-columns:repeat(auto-fill,minmax(var(--w),1fr))}
+.g label{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 12px;border:1.5px solid #c4ccd9;border-radius:8px;cursor:pointer}
+.g label:has(:checked){background:#f6c431;border-color:#304566;font-weight:600}.g input{accent-color:#304566;width:18px;height:18px;flex:none}
+:focus-visible{outline:3px solid #304566;outline-offset:2px}
+button{margin-top:18px;font:600 17px 'Be Vietnam Pro',Arial;padding:13px 34px;border:0;border-radius:8px;background:#304566;color:#fff;cursor:pointer}
+#loi{color:#b3261e;font-weight:600;margin:14px 0 0}#loi:empty{display:none}
+button:disabled{opacity:.6;cursor:wait}
+.g label.het{background:#eceef2;color:#5b6678;cursor:not-allowed}.g label.het::after{content:"Đã có người chọn";margin-left:auto;font-size:14px}
+</style></head><body>
+<main><img src="anh-tieu-de.png" alt="Kiddy House, Trao đổi về con: giáo viên trò chuyện cùng phụ huynh trong lớp học">
+<form id="f"><section><h1>Thông báo họp phụ huynh, học kỳ 1 (2026 – 2027)</h1>
+Kính thưa Quý Phụ huynh,<br>Mầm non Kiddy House – Ngôi Nhà Trẻ Thơ trân trọng thông báo tới Quý Phụ huynh về buổi họp “Trao đổi về con” trong Học kỳ 1 (năm học 2026 – 2027), cụ thể:
+<dl><dt>Thời gian</dt><dd>Từ 7:30 đến 12:30, thứ Bảy, ngày 09 tháng 01 năm 2027</dd><dt>Địa điểm</dt><dd>Cơ sở Kiddy House</dd><dt>Hình thức</dt><dd>Gặp mặt trực tiếp (họp 1:1 giữa giáo viên với ba mẹ), mỗi lượt 20 phút</dd><dt>Nội dung</dt><dd>Báo cáo kết quả trưởng thành của con. Định hướng hoạt động trong Học kỳ 2.</dd></dl>
+Để buổi họp diễn ra thuận tiện, Quý Phụ huynh vui lòng đăng ký giờ gặp giáo viên. Kiddy House sẽ giữ giờ họp cho Phụ huynh phản hồi sớm nhất. Nếu trùng lịch, nhà trường sẽ thông báo lại để Phụ huynh chọn khung giờ khác.</section>
+<section><label class="q" for="be">Ba/Mẹ của bé (nickname của con)? <span class="r">*</span></label><input type="text" id="be" required></section>
+<section><label class="q" for="sdt">Số điện thoại của Phụ huynh? <span class="r">*</span></label><small>Số có dùng Zalo để nhà trường tiện liên hệ.</small><input type="tel" id="sdt" required pattern="(0|\+84)[0-9]{9}" title="Ví dụ: 0901234567"></section>
+<fieldset><legend>Lớp của con là? <span class="r">*</span></legend><div class="g" id="lop" style="--w:260px"></div></fieldset>
+<fieldset><legend>Ba/Mẹ sẽ chọn khung giờ họp là? <span class="r">*</span></legend><small>Mỗi lượt họp kéo dài 20 phút. Vui lòng chọn một khung giờ. Giờ đã có phụ huynh cùng lớp chọn sẽ bị khóa.</small><div class="g" id="gio" style="--w:100%"></div></fieldset>
+<section><h2 style="font-size:20px;margin:0 0 6px">Trân trọng cám ơn Quý Phụ huynh đã dành thời gian tham dự cuộc họp.</h2>Kính chúc Quý Phụ huynh chuẩn bị bước sang một năm mới tràn đầy may mắn và sức khỏe.</section>
+<p id="loi" role="alert"></p><button id="gui">Gửi đăng ký</button></form>
+<section id="ok" hidden tabindex="-1"><h2>Kiddy House đã nhận được đăng ký của Ba/Mẹ</h2>Trân trọng cảm ơn Quý Phụ huynh đã dành thời gian tham dự cuộc họp. Kính chúc Quý Phụ huynh bước sang năm mới tràn đầy may mắn và sức khỏe.</section></main>
+<script>{
+const $=i=>document.getElementById(i),h=p=>Math.floor(p/60)+':'+String(p%60).padStart(2,'0');
+const ve=(id,ds)=>$(id).innerHTML=ds.map((v,i)=>`<label><input type="radio" name="${id}" id="${id}${i}" value="${v}" required>${v}</label>`).join('');
+ve('lop',['Nemo A (12 – 24 tháng)','Nemo B (24 – 36 tháng)','Nemo C (24 – 36 tháng)','Baloo (3 – 4 tuổi)','Paddington (4 – 5 tuổi)']);
+ve('gio',Array.from({length:15},(_,i)=>'Lượt '+(i+1)+': Từ '+h(450+i*20)+' – '+h(470+i*20)));
+const goi=(q,o)=>fetch('https://script.google.com/macros/s/AKfycbzH9BiRZ-3cizbmYy0Hvn98jLjtiRsiD63M50AlZvRA9ZFTu0BHarG-f9d99Q_ectztlA/exec'+q,{credentials:'omit',...o}).then(r=>r.json());
+let daChon=[];
+const lopChon=()=>document.querySelector('input[name=lop]:checked')?.value;
+const khoaGio=()=>document.querySelectorAll('input[name=gio]').forEach(o=>{const het=daChon.includes(lopChon()+'|'+o.value);o.disabled=het;if(het)o.checked=false;o.parentNode.classList.toggle('het',het)});
+const taiGio=()=>goi('?xem=gio').then(d=>{daChon=d;khoaGio()}).catch(()=>{});
+const bao=t=>{$('gui').disabled=false;$('gui').textContent='Gửi đăng ký';$('loi').textContent=t};
+$('lop').addEventListener('change',()=>{khoaGio();taiGio()});
+taiGio();
+$('f').addEventListener('submit',e=>{e.preventDefault();$('loi').textContent='';$('gui').disabled=true;$('gui').textContent='Đang gửi…';
+goi('',{method:'POST',body:JSON.stringify({be:$('be').value,sdt:$('sdt').value,lop:lopChon(),gio:document.querySelector('input[name=gio]:checked').value})}).then(k=>{
+if(k.ok){$('f').hidden=true;$('ok').hidden=false;$('ok').focus();return}
+daChon=k.daChon;khoaGio();bao('Khung giờ này vừa có phụ huynh khác chọn. Ba/Mẹ vui lòng chọn giờ khác rồi gửi lại.')})
+.catch(()=>bao('Chưa gửi được đăng ký. Ba/Mẹ vui lòng kiểm tra mạng và bấm gửi lại.'))});
+}</script></body></html>
